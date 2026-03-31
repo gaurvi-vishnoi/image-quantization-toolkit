@@ -1,0 +1,37 @@
+# Compiled binaries
+YourProgram
+YourProgram.exe
+*.exe
+*.out
+*.o
+
+# Generated output files
+*.rgb
+*.ppm
+out_images/
+plots/
+
+# CSV results
+analysis_results.csv
+extra_credit_analysis.csv
+errors_*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sample images (if you don't want to include them)
+sample_images/
